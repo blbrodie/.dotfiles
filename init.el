@@ -343,7 +343,11 @@
   ;; typing). evil-collection now defaults this to 'normal, which left RET
   ;; bound to `newline' in insert state — so commands never submitted and
   ;; M-x shell appeared frozen. Must be set before `evil-collection-init'.
-  (setq evil-collection-repl-submit-state 'insert)
+  ;; Newer evil-collection replaced `evil-collection-repl-submit-state' with
+  ;; `evil-collection-binding-overrides'; the old variable is silently ignored.
+  (setq evil-collection-binding-overrides
+        '((repl-submit :state (normal insert))
+          (repl-newline :enabled nil)))
   :config
   (evil-collection-init))
 
