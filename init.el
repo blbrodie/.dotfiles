@@ -989,12 +989,12 @@ separators with dots and removing the `.py` extension."
  '(magit-todos-insert-after '(bottom) nil nil "Changed by setter of obsolete option `magit-todos-insert-at'")
  '(package-selected-packages
    '(ag auctex auto-package-update browse-kill-ring cape company corfu
-        corfu-terminal csv-mode diff-hl direnv elixir-mode elm-mode
+        corfu-terminal csv-mode diff-hl direnv eglot elixir-mode elm-mode
         embark-consult erlang evil-collection evil-matchit evil-surround
         exec-path-from-shell flx-ido flycheck git-link go-mode graphql-mode
         groovy-mode gruvbox-theme hl-todo jq-mode json-mode kotlin-mode lsp-java
-        magit marginalia native-complete orderless protobuf-mode
-        restclient ripgrep rubocop ruff-format shell-maker solarized-theme
+        magit marginalia native-complete orderless protobuf-mode restclient
+        ripgrep rubocop ruff-format shell-maker solarized-theme
         string-inflection swift-mode treesit-auto vertico web-mode wgrep-ag
         ws-butler yaml-mode yari zenburn-theme)))
 (custom-set-faces
